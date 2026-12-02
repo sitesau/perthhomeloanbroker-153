@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1061,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-153",
+  "project": "home-loan-brokers-perth-red-flags-8889213de1d3281f48a571ffb20bf",
+  "parent_t1_ref": "perthhomeloanbroker-012",
+  "node_role": "buffer",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "home loan brokers perth red flags",
+  "intended_url": "https://sitesau.github.io/perthhomeloanbroker-153/",
+  "tier": "T2",
+  "writeback_nonce": "33c2e9c7cd21b19b",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/home-loan-brokers-perth-012/",
+      "anchor": "this home loan brokers perth resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
